@@ -11,21 +11,46 @@
   },
   {
     "section":"1.3 The trap /æ/ vowel",
+    "instruction": "Transcribe these words with the trap /æ/ vowel.",
+    "exercise_set": "man, back, tax, plan, mass, track, tag, add, van, fact, brand, fat, stand, act, vat, pack, tab, black, rant, snack, fan, wrap, gas, lab, ban, lack, cat, flat, hand, snap"
+  },
+  {
+    "section":"1.3 The trap /æ/ vowel",
+    "instruction": "Transcribe these words with the kit /ɪ/ vowel or the trap /æ/ vowel.",
+    "exercise_set": "tap, mat, trim, strand, tick, rack, lip, drag, pin, rim, lap, grin, lad, wig, scrap, grill, bat, wit, span, lid, valve, stiff, skim, wax, wrist, grip, trap, pill, knit, tram"
+  },
+  {
+    "section":"1.4 The dress /​e/​ vowel",
+    "instruction": "Transcribe these words with the dress /e/ vowel.",
+    "exercise_set": "best, next, web, help, set, well, press, red, let, end, bread, rent, text, pet, head, den, rest, friend, step, dress, bed, bell, neck, desk, spread, pen, wet, mess, hell, ten"
+  },
+  {
+    "section":"1.4 The dress /​e/​ vowel",
+    "instruction": "Transcribe these words with the kit /ɪ/ , trap /æ/ or dress /e/ vowels.",
+    "exercise_set": "nest, wag, vet, lick, bent, limb, melt, flint, axe, pest, drift, rag, drip, pram, sift, vent, fig, tract, skid, tread, din, nip, sap, deck, gift, dam, frisk, crest, glint, ramp, kilt, plaid, lilt, nick, glen, kit, damp, lag, sniff, crab"
+  },
+{
+    "section":"1.5 The lot /ɒ/ vowel",
+    "instruction": "Transcribe these words with the lot /ɒ/ vowel.",
+    "exercise_set": "top, want, stop, log, stock, cost, rock, hot, golf, box, loss, bomb, spot, god, boss, block, crop, plot, dog, swan, rob, squad, bond, fox, cross, drop, lock, pot, what"
+  },
+{
+    "section":"1.5 The lot /ɒ/ vowel",
+    "instruction": "Transcribe these words with the kit /ɪ/ , trap /æ/ , dress /e/ or lot /ɒ/ vowels.",
+    "exercise_set": "quill, keg, sag, twig, silt, flock, crib, pact, sect, cleanse, smack, mop, knock, limp, fad, whim, mend, fizz, amp, bib, wand, squint, slack, scalp, fog, wren, cod, bless, bid, clamp, guild, zap, splint, frill, elm, dock, wasp, cog, whisk, bend"
+  },
+{
+    "section":"",
     "instruction": "",
     "exercise_set": ""
   },
-  {
-    "section":" ",
+{
+    "section":"",
     "instruction": "",
     "exercise_set": ""
   },
-  {
-    "section":" ",
-    "instruction": "",
-    "exercise_set": ""
-  },
-  {
-    "section":" ",
+{
+    "section":"",
     "instruction": "",
     "exercise_set": ""
   },
