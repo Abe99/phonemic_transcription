@@ -3,41 +3,46 @@
   {
     "section":"The Voiceless Postalveolar Fricative /ʃ/ .",
     "instruction": "Transcribe these words with /ʃ/ ",
-    "exercise_set": ""
+    "exercise_set": "shop, push, dish, pressure, shrub, finish, mesh, sugar, shipment, shun, gnash, shin, sham, wish, shelter, radish, bush, shocker, shelf, squash, Welsh, fetish, chef, washer, shepherd, fisher, lush, shell, posh, shatter, ship, blush, shred, shove, wash, sheriff, shed, fissure, smash, cash"
   },
  {
     "section":"The Voiced Postalveolar Fricative /ʒ/ ",
     "instruction": "Transcribe these words with /ʒ/",
-    "exercise_set": ""
+    "exercise_set": "pleasure, leisure, measure, treasure"
   },
  {
     "section":"Voiceless postalveolar affricate /ʧ/",
     "instruction": "Transcribe these words with /ʧ/",
-    "exercise_set": ""
+    "exercise_set": "chest, match, vulture, watch, hatchet, chip, rich, inch, lecture, signature, butcher, twitch, bunch, patch, which, chop, lunch, chimp, culture, notch, wrench, hatch, quench, chicken, itch, check, bachelor, scratch, touch, catch, sculpture, glitch, blotch, venture, pitch, batch, fracture, drench, zilch, crutch"
   },
  {
     "section":"The Voiced Postalveolar Affricate /ʤ/",
     "instruction": "Transcribe these words with /ʤ/",
-    "exercise_set": ""
+    "exercise_set": "badge, vintage, algebra, jet, suggest, jacket, gin, jab, package, binge, hedge, digit, ninja, syringe, carriage, jazz, edge, spillage, wedge, jam, singe, cottage, gadget, dodge, jump, fudge, plunger, image, register, nudge, gist, cabbage, pledge, fidget, Japan, passage, sausage, smudge"
   },
  {
     "section":"The Voiced Palatal Approximant /j/",
     "instruction": "Transcribe these words with /j/",
-    "exercise_set": ""
+    "exercise_set": "yob, canyon, yoghurt, yap, yet, yelp, yonder, yacht, yak, yam, yell, yuck, yum, Yen, yes"
   },
  {
     "section":"The Voiced Velar Nasal /ŋ/",
     "instruction": "Transcribe these words with /ŋ/",
-    "exercise_set": ""
+    "exercise_set": "bank, pudding, sing, drunk, anchor, gang, song, link, rank, kink, ping, tongue, king, twang, monk, wink, bring, honk, kingdom, flank, wrong, bung, linger, tank, sibling, sarong, booking, wedding, punk, pang, yank, finger, spring, clink, fling, drink, shilling, hang, hunger, conquer, prank"
   },
  {
-    "section":"The Voiced and Voiceless Dental Fricatives /​θ/ and /ð/",
-    "instruction": "Transcribe these words with /θ/ or /ð/",
-    "exercise_set": ""
+    "section":"The Voiced Dental Fricative /ð/",
+    "instruction": "Transcribe these words with /ð/",
+    "exercise_set": "this, with, other, weather, another, together, whether, mother, leather, brother, that, gather, thus, bother"
+  },
+{
+    "section":"The Voiceless Dental Fricatives /θ/",
+    "instruction": "Transcribe these words with /θ/",
+    "exercise_set": "thatcher, health, thing, think, thank, death, smith, threat, method, thumb, thread, thick, nothing, thin, theft, thriller, wealth, thrill, depth, myth, thong"
   },
  {
     "section":"/ʃ ʒ ʧ ʤ j ŋ θ ð/ revision",
     "instruction": "Transcribe these words with /ʃ ʒ ʧ ʤ j ŋ θ ð/",
-    "exercise_set": ""
+    "exercise_set": "breath, chapter, yet, wing, midge, flourish, tether, bulge, hush, filth, building treasure, adventure, blemish, ginger, mammoth, anger, shimmer, college, challenge, bishop, Gothic, spelling, yonder, punch, shutter, plethora, junk, stricture, sponge, parish, winch, damage, meringue, feather, pleasure, thug, relish, scrunch, canyon, ligature, message, gangster, ethnic, wither, shrimp, belch, gender, measure, attachment, jogger, inkling, thorough, splash, smother, yak, stretcher, percentage, gong, chill, genetic, cloth, conjecture, fledgling, chunk, shopper, stealth, lung, ash, chick, yacht, lodge, attach, shrink, moth, yob, ranking, slither, shunt, jilt, pink, chin, rapture, marriage, bang, crotch, heather, yank, shrill, switch, lunge, string"
   },
 ]
